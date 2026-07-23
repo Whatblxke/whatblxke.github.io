@@ -1,2 +1,2 @@
-# whatblxke.github.io
+# whatblxke.live
 Personal Links Website
